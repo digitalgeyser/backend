@@ -1,4 +1,4 @@
-module github.com/timotej/frontend
+module github.com/timotej/backend
 
 go 1.25.6
 
